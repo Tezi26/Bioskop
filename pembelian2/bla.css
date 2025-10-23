@@ -1,0 +1,96 @@
+body {
+     width: 204,5vh;
+    height: 100vh;
+     background: linear-gradient(60deg, 	#5d0076, #000000);
+  background-size: 400% 400%;  /* perbesar area supaya bisa bergerak */
+  animation: gradientAnim 8s ease infinite; /* animasi jalan terus */
+}
+
+@keyframes gradientAnim {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.kartunya{
+  width: 30vh;
+  margin-top: 180px;
+  border-radius: 23px;
+  margin-left: 50vh;
+  transition: transform 0.5s ease;
+  box-shadow: 1px 1px 8px black;
+}
+
+.kartunya:hover{
+   transform: scale(1.05);
+   box-shadow: 1px 1px 40px #c900ff;
+     border: 2px solid #c900ff;
+
+}
+
+.aturjo {
+  display: flex;
+}
+
+.balok {
+  background-color: #5d0076;
+  width: 60vh;
+  height: 40vh;
+  margin-top: 26vh;
+  border-radius: 20px;
+  margin-left: 20px;
+   border: 2px solid #c900ff;
+
+  
+}
+
+
+h1 {
+  color: aliceblue;
+  font-family: Cascadia Code, Consolas, 'Courier New', monospace;
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+h2 {
+  color:rgb(166, 166, 167);
+  text-align: center;
+  font-size: small;
+
+}
+
+.tiket {
+  margin-top: 27px;
+ margin-left: 60px;
+  text-align: center;
+  background:  #ffffff ;
+  width: 45vh;
+  height: 6vh;
+  border-radius: 20px;
+  transition: transform 0.5s ease;
+ 
+  
+}
+
+.tiket h1 {
+  color: #3d0742;
+  
+}
+
+.tiket:hover{
+  transform: scale(1.05);
+   box-shadow: 1px 1px 40px #c900ff;
+     
+    
+}
+li {
+  list-style: none;
+   text-decoration: none;
+}

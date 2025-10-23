@@ -1,0 +1,11 @@
+body {
+      width: 204,5vh;
+    height: 100vh;
+     background: linear-gradient(60deg, #053154, #000000);
+  background-size: 400% 400%;  /* perbesar area supaya bisa bergerak */
+  animation: gradientAnim 8s ease infinite; /* animasi jalan terus */
+}
+
+h1 {
+    text-align: center;
+}
